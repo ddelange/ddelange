@@ -5,12 +5,12 @@
 | name                                                   | description                                                     |   stars |
 |--------------------------------------------------------|-----------------------------------------------------------------|---------|
 | [ml](https://github.com/stars/ddelange/lists/ml)       | NLP, Knowledge Extraction, Computer Vision, ...                 |     891 |
-| [dev](https://github.com/stars/ddelange/lists/dev)     | Developer Experience, Life Hacks, CLI Productivity, ...         |     643 |
-| [db](https://github.com/stars/ddelange/lists/db)       | Databases, Connectors, Converters, ...                          |     297 |
+| [dev](https://github.com/stars/ddelange/lists/dev)     | Developer Experience, Life Hacks, CLI Productivity, ...         |     644 |
+| [db](https://github.com/stars/ddelange/lists/db)       | Databases, Connectors, Converters, ...                          |     298 |
 | [etl](https://github.com/stars/ddelange/lists/etl)     | Extract-Transform-Load, Data Wrangling, Data Mining, ...        |     270 |
 | [ops](https://github.com/stars/ddelange/lists/ops)     | Kubernetes, Autoscaling, Automation, ...                        |     241 |
 | [fe](https://github.com/stars/ddelange/lists/fe)       | Front-End, Full-Stack, App Development, ...                     |     179 |
-| [graph](https://github.com/stars/ddelange/lists/graph) | Knowledge Graphs, Graph Learning, GraphQL, ...                  |     163 |
+| [graph](https://github.com/stars/ddelange/lists/graph) | Knowledge Graphs, Graph Learning, GraphQL, ...                  |     162 |
 | [mlops](https://github.com/stars/ddelange/lists/mlops) | Plan, Code, Build, Test, Release, Deploy, Operate, Monitor, ... |     156 |
 | [km](https://github.com/stars/ddelange/lists/km)       | Knowledge Management, Digital Garden, Second Brain, ...         |      89 |
 | [net](https://github.com/stars/ddelange/lists/net)     | TCP/IP, everything on top of it...                              |      65 |
